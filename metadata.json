@@ -1,0 +1,7 @@
+{
+  "name": "Iranian Church DC - Official Landing Page",
+  "description": "A professional, highly animated landing page for the Iranian Church in Washington D.C., featuring AI-powered concierge and grounding services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
